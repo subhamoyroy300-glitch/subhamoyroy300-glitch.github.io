@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.subhamoy.billing",
+        "sha256_cert_fingerprints": ["A9:9F:4C:F1:EC:FB:13:49:DF:86:26:2C:35:EE:B2:27:5E:FD:7C:EE:F7:BD:61:43:D1:8A:7A:5B:AF:77:5B:4E"]
+      }
+    }]
